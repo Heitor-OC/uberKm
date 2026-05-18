@@ -1,0 +1,99 @@
+# Android Studio / IntelliJ
+
+.idea/
+*.iml
+
+# Gradle
+
+.gradle/
+build/
+*/build/
+
+# Local configuration
+
+local.properties
+
+# Android generated files
+
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APKs / Bundles
+
+*.apk
+*.ap_
+*.aab
+
+# Dex
+
+*.dex
+
+# Java / Kotlin compiled files
+
+*.class
+
+# Logs
+
+*.log
+
+# Generated files
+
+generated/
+
+# Android Studio caches
+
+.navigation/
+.caches/
+
+# Signing keys (NUNCA COMMITAR)
+
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# Google Services (se usar no futuro)
+
+google-services.json
+
+# Firebase Crashlytics
+
+crashlytics.properties
+fabric.properties
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Temporary files
+
+*.tmp
+*.swp
+*.swo
+*~
+
+# Android profiling
+
+*.hprof
+
+# VS Code (opcional)
+
+.vscode/
+
+# Environment files (caso use futuramente)
+
+.env
+.env.*
+
+# Test outputs
+
+test-output/
+coverage/
+jacoco/
+
+# Screenshots / recordings locais
+
+screenshots/
+recordings/
